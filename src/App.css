@@ -1,38 +1,315 @@
-.App {
+/* General Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+.home-container {
+  padding: 2rem;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.hero-box {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  color: white;
+  max-width: 800px;
+  margin: auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease-in-out;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.hero-box h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.hero-box p {
+  color: #f1f5f9;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.start-btn {
+  background: white;
+  color: #0077ff;
+  padding: 0.9rem 2rem;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: bounce 2s infinite;
+}
+
+.start-btn:hover {
+  background: #0077ff;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.subnote {
+  margin-top: 0.8rem;
+  color: #e5e5e5;
+  font-size: 0.9rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+
+.section {
+  margin: 4rem auto;
+  max-width: 1000px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.benefits-box {
+  display: flex;
+  justify-content: space-around;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.benefit {
+  flex: 1;
+  min-width: 200px;
+  background: linear-gradient(135deg, #ffffff, #f0f9ff);
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.benefit h3 {
+  color: #0077ff;
+  margin-bottom: 0.5rem;
+}
+
+.myth-fact-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.myth-card {
+  background: white;
+  border-left: 6px solid #0077ff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.try-btn {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 25px;
+  margin-top: 2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.try-btn:hover {
+  background: #0059b3;
+}
+
+.footer-cta {
+  background: #f1f5f9;
+  padding: 3rem 2rem;
+  margin-top: 3rem;
+  border-radius: 20px;
+}
+
+.footer-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-cta p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.footer-cta button {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-cta button:hover {
+  background: #0059b3;
+}
+
+
+.fact-container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.fact-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.back-btn {
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #0077ff;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.fact-header h2 {
+  color: #333;
+  font-size: 1.4rem;
+}
+
+.description {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.example-claims {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.example-claims span {
+  display: inline-block;
+  background: #f1f5f9;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  margin: 0.4rem;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.example-claims span:hover {
+  background: #0077ff;
+  color: white;
+  border-color: #0077ff;
+}
+
+.claim-input {
+  width: 100%;
+  height: 120px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.check-btn {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.check-btn:hover {
+  background: #0059b3;
+}
+
+
+.result-card {
+  background: white;
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.result-type {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #0077ff;
+  margin-bottom: 0.5rem;
+}
+
+.claim-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.analysis {
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+.sources {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-actions button {
+  background: #f1f5f9;
+  border: 1px solid #ccc;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-actions button:hover {
+  background: #0077ff;
+  color: white;
+  border-color: #0077ff;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
   }
-  to {
-    transform: rotate(360deg);
+  50% {
+    transform: translateY(-5px);
   }
 }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+} */

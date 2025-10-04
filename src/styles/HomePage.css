@@ -1,0 +1,150 @@
+/* General Container */
+.home-container {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Hero Section - Full Width */
+.hero-box {
+  width: 100%;
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  border-radius: 0; /* remove card corners for full width */
+  margin: 0; /* remove auto margin */
+}
+.hero-box h1 {
+  font-size: 60px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.hero-box p {
+  font-size: 20px;
+  margin: 15px 0;
+}
+.subnote {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #eee;
+}
+
+/* Buttons */
+.start-btn,
+.try-btn,
+.footer-cta-btn {
+  display: inline-block;
+  text-decoration: none; /* remove underline */
+  padding: 16px 32px;
+  margin-top: 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.start-btn {
+  background: #fff;
+  color: #7b2ff7;
+}
+.start-btn:hover {
+  background: #f1e9ff;
+}
+
+.try-btn {
+  background: #7b2ff7;
+  color: #fff;
+}
+.try-btn:hover {
+  background: #6324c0;
+}
+
+.footer-cta-btn {
+  background: #fff;
+  color: #7b2ff7;
+}
+.footer-cta-btn:hover {
+  background: #f1e9ff;
+}
+
+/* Section General */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+.section-sub {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+/* Benefits */
+.benefits-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.benefit {
+  flex: 1;
+  min-width: 260px;
+  max-width: 300px;
+  background: linear-gradient(135deg, #fbeaff, #ffe9f5);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.benefit h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+/* Myths & Facts - Vertical Cards */
+.myth-fact-box {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.myth-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+.myth-card p:first-child {
+  color: #d9534f;
+  font-weight: bold;
+}
+.myth-card p:last-child {
+  margin-top: 12px;
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Footer CTA */
+.footer-cta {
+  width: 100%;
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.footer-cta h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+.footer-cta p {
+  max-width: 650px;
+  margin: 0 auto 30px auto;
+  font-size: 18px;
+}
