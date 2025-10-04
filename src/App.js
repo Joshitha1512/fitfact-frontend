@@ -1,27 +1,9 @@
-// import React from "react";
-// import Hero from "./components/Hero";
-// import FactChecker from "./components/FactChecker";
-// import About from "./components/About";
-// import Footer from "./components/Footer";
-// import "./App.css";
-
-// function App() {
-//   return (
-//     <div className="App">
-//       <Hero />
-//       <FactChecker />
-//       <About />
-//       <Footer />
-//     </div>
-//   );
-// }
-
-// export default App;
-
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import HomePage from "./HomePage";
 import FactCheckPage from "./FactCheckPage";
-import reactrouterdom from "react-router-dom";
+import "./App.css"; // keep your app styling
+
 function App() {
   return (
     <Router>

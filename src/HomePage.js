@@ -72,8 +72,8 @@ export default function HomePage() {
             },
           ].map((item, idx) => (
             <motion.div key={idx} whileHover={{ scale: 1.05 }} className="myth-card">
-              <p>❌ Myth: {item.myth}</p>
-              <p>✅ Fact: {item.fact}</p>
+              <p>Myth: {item.myth}</p>
+              <p>Fact: {item.fact}</p>
             </motion.div>
           ))}
         </div>
